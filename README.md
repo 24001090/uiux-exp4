@@ -11,10 +11,8 @@ To Design a wireframe diagram for a generic application or website using Balsami
 4. Product Listing & Checkout/Final Action Screens
 
 ## Output:
-<img width="883" height="781" alt="ex 4(1)" src="https://github.com/user-attachments/assets/c60d8602-39da-4a94-97a6-821b26269d42" />
-
-<img width="860" height="791" alt="ex 4(2)" src="https://github.com/user-attachments/assets/561f6da1-b365-4c88-b28a-10149588c0bd" />
-
+<img width="890" height="770" alt="4(1)" src="https://github.com/user-attachments/assets/8216dc53-d471-43b2-81e0-3cf8af6f29f7" />
+<img width="884" height="746" alt="4(2)" src="https://github.com/user-attachments/assets/b589e9b9-aca6-4b78-b3c8-05e708c1091c" />
 
 ## Result:
 The wireframe diagram for a generic application or website using Balsamiq is designed and verified.
